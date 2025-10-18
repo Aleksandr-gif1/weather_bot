@@ -24,6 +24,7 @@ func New(db *pgxpool.Pool) Repo {
 	}
 }
 
+// работа с бд запросы в неё
 func (r *Repo) GetUserCity(ctx context.Context, UserID int64) (string, error) {
 	var city string
 	row := r.db.QueryRow(ctx, "select coalesce(city,'') from users where id=$1", UserID)

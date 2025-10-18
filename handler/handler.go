@@ -43,6 +43,7 @@ func (h *Handler) Start() {
 	}
 }
 
+// обработчик запросов
 func (h *Handler) handleUpdate(update tgbotapi.Update) {
 	if update.Message == nil {
 		return

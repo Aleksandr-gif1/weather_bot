@@ -6,6 +6,7 @@ import (
 	"net/http"
 )
 
+// Запросы к апи для получения json с данными и преобразованием его
 type OpenWeatherClient struct {
 	apiKey string
 }
